@@ -57,7 +57,7 @@ export const LINK_GROUPS: LinkGroup[] = [
       {
         slug: 'trive-services',
         title: 'Trive Services',
-        description: 'Mobile aquarium care and bike servicing — booked online.',
+        description: 'Mobile aquarium care and bike servicing, booked online.',
         url: 'https://triveservices.uk',
         status: 'building',
       },
@@ -104,6 +104,13 @@ export const ELSEWHERE_LINKS: SiteLink[] = [
     title: 'GitHub',
     description: 'Source code and open-source projects.',
     url: 'https://github.com/Ryan-Atkinson87',
+    status: 'live',
+  },
+  {
+    slug: 'linkedin',
+    title: 'LinkedIn',
+    description: 'LinkedIn profile.',
+    url: 'https://www.linkedin.com/in/ryan-atkinson-804a5b1a8',
     status: 'live',
   },
 ];

@@ -26,7 +26,7 @@ function App() {
           <p className="eyebrow">trivedev.uk</p>
           <h1 className="h1">Apps and tools, built end to end.</h1>
           <p className="lede">
-            The home for everything under the Trive Dev name — live projects, work in progress, and the
+            The home for everything under the Trive Dev name: live projects, work in progress, and the
             brands built on top of it.
           </p>
         </section>
