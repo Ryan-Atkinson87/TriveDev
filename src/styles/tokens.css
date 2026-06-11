@@ -1,0 +1,68 @@
+/* ============================================================================
+   Trive Group — design tokens
+   Shared brand system: Raleway + JetBrains Mono, warm neutrals, Trive Green.
+   Light / dark via [data-theme] on <html>.
+   ========================================================================== */
+
+:root {
+  /* Brand constants */
+  --brand-green:       #089848;  /* the mark only */
+  --brand-green-deep:  #047235;  /* text/icon on light (AA) */
+  --brand-green-light: #16B258;  /* text/icon on dark (AA) */
+  --brand-ink:         #0B0D0C;
+  --brand-paper:       #F7F7F4;
+
+  /* Warm neutral ramp */
+  --n00:#FFFFFF; --n05:#F7F7F4; --n10:#EDEDE8; --n20:#D8D8D1; --n30:#B8B8AF;
+  --n40:#8A8A81; --n50:#5E5E57; --n60:#3D3D38; --n70:#232321; --n80:#141413; --n90:#0B0D0C;
+
+  /* Status accents */
+  --status-building: #C08E1A;
+  --status-building-soft: #FCF3E0;
+
+  /* Type */
+  --display:'Raleway', system-ui, sans-serif;
+  --body:'Raleway', system-ui, sans-serif;
+  --mono:'JetBrains Mono', ui-monospace, monospace;
+
+  /* Radius / shadow / motion */
+  --r-xs:4px; --r-sm:6px; --r-md:10px; --r-lg:16px; --r-xl:24px; --r-pill:999px;
+  --shadow-sm:0 1px 2px rgba(11,13,12,.05), 0 1px 1px rgba(11,13,12,.03);
+  --shadow-md:0 4px 14px rgba(11,13,12,.07), 0 1px 3px rgba(11,13,12,.04);
+  --shadow-lg:0 22px 48px rgba(11,13,12,.12), 0 5px 12px rgba(11,13,12,.06);
+  --ease:cubic-bezier(.22,.61,.36,1);
+
+  /* ---- Light theme (default) ---- */
+  --bg:         var(--n05);
+  --bg-2:       #FBFBF9;
+  --surface:    var(--n00);
+  --surface-2:  var(--n10);
+  --ink:        var(--n90);
+  --ink-muted:  var(--n50);
+  --ink-subtle: var(--n40);
+  --line:       var(--n20);
+  --line-soft:  var(--n10);
+  --accent:      var(--brand-green-deep);
+  --accent-soft: #E7F2EC;
+  --accent-ink:  #FFFFFF;
+  --selection:   #CDEBD9;
+}
+
+:root[data-theme="dark"] {
+  --bg:         var(--n90);
+  --bg-2:       #0E110F;
+  --surface:    var(--n80);
+  --surface-2:  var(--n70);
+  --ink:        var(--n05);
+  --ink-muted:  var(--n30);
+  --ink-subtle: var(--n40);
+  --line:       var(--n60);
+  --line-soft:  var(--n70);
+  --accent:      var(--brand-green-light);
+  --accent-soft: #10261A;
+  --accent-ink:  #0B0D0C;
+  --selection:   #134327;
+  --status-building-soft: #2B210C;
+  --shadow-md:0 4px 14px rgba(0,0,0,.5), 0 1px 3px rgba(0,0,0,.4);
+  --shadow-lg:0 22px 48px rgba(0,0,0,.6), 0 5px 12px rgba(0,0,0,.4);
+}
